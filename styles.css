@@ -1,0 +1,12 @@
+body {
+  background-color: hwb(240 96% 4%);
+}
+
+h3 {
+  margin-top: 30px;
+  color: hsl(0, 21%, 5%);
+}
+
+footer {
+  margin-top: 40px;
+}
